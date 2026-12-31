@@ -4,7 +4,7 @@
 
 
 ----------------
-En esta carpeta encontraremos varios proyectos de Blockchain con lenguaje de programacion Solidity, hay software diferentes, uno de ellos es creados como guardar variables en Blockchain , pasando por firmas de almacenamiento, hasta tareas, votaciones, candidatos electorales almacenados en Blockchain y contratos inteligentes, todos los datos enlasados entre si con Blockchain, todo desde el IDE de solidity, el cual necesitara que se descargue el IDE como se muestra en los siguientes pasos. 
+En esta carpeta encontraremos varios proyectos de Blockchain con lenguaje de programacion Solidity, hay software diferentes, uno de ellos es creados como guardar variables en Blockchain , pasando por firmas de almacenamiento, hasta tareas, votaciones, candidatos electorales almacenados en Blockchain y contratos inteligentes, todos los datos enlazados entre si con Blockchain, todo desde el IDE de solidity, el cual necesitara que se descargue el IDE como se muestra en los siguientes pasos y luego se explica cómo configurar el entorno para ponerlo a funcionar. 
 
 Con el fin de poner a funcionar los software hay que descargar el repositorio.
 Luego de descargar git desde la pagina fuente, Se puede descargar estos programas dando click en el boton verde y en dowload o siguiendo los pasos a continuacion.
